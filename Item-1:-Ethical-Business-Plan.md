@@ -16,33 +16,36 @@ B.4. Key Questions:
 
 C.1 : OKRs: 
 
-* Objective: Build Prototype & Raise Funding
-* * Key Result: Create beta device for testing
-* * Key Result: Identify and troubleshoot device issues
-* * Key Result: Pitch to 10 investors
-* * Key Result: Secure $x amount of funding 
-* Objective: Ensure Regulatory Compliance
-* * Key Result: Create framework that promotes transparency amd accountability
-* * Key Result: Strengthen data privacy 
-* * Key Result: Reduce health and safety incidents
-* * Key Result: Pass all compliance audits 
-* Objective: Begin Marketing Campaign
-* * Key Result: Increase website traffic
-* * Key Result: Launch $X campaign on Instagram 
-* * Key Result: Sign up X amount of influences
-* * Key Result: Offer discount for first X users
-* Objective: Launch Product
-* * Key Result: Create product documentation
-* * Key Result: Obtain product vendors
-* * Key Result: Create training videos
-* * Key Result: Fulfill device inventory requirements
-* Objective: Expand Customer Base
-* * Key Result: Conduct customer surveys
-* * Key Result: Raise/ensure customer satisfaction above 9/10
-* * Key Result: Increase ad campaigns
+1.  Objective: Build Prototype & Raise Funding
+2.  Objective: Ensure Regulatory Compliance
+3.  Objective: Begin Marketing Campaign & Expand Customer Base
+4.  Objective: Launch Product
 
 
 C.2: Metrics:
+1. 
+* * Key Result: Create beta device for testing
+* * Key Result: Identify and troubleshoot device issues
+* * Key Result: Pitch to 10 investors
+* * Key Result: Secure $500,000 amount of funding
+2.
+* * Key Result: Create framework that promotes transparency and accountability
+* * Key Result: Strengthen data privacy
+* * Key Result: Reduce health and safety incidents by 20%
+* * Key Result: Pass all compliance audits 
+3. 
+* * Key Result: Increase website traffic by 30%
+* * Key Result: Launch partner campaign on Instagram 
+* * Key Result: Sign up 10 influences as reps
+* * Key Result: Offer discount for first 100 users
+* * Key Result: Conduct customer surveys
+* * Key Result: Raise/ensure customer satisfaction above 9/10
+* * Key Result: Increase ad campaigns by 15%
+4.
+* * Key Result: Create product documentation
+* * Key Result: Obtain 5 product vendors
+* * Key Result: Create training videos
+* * Key Result: Fulfill device inventory requirements of at least 500 units
 
 C.3: Ethical Impact(s)/Issue(s):
 
