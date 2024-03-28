@@ -11,10 +11,10 @@ A number of years ago, a company called b8ta hosted a variety of both on the mar
 B.3. Purpose/Values/Mission: 
 
 B.4. Key Questions: 
-     1. How can our startup have a positive impact on those within the medical field
-     2. What can we do to ensure the safety of the patient using our tech
-     3. Will our startup assist to make the tasks within the medical field significantly easier and efficient?
-     4. What is deemed as a successful outcome from our startup?
+1. How can our startup have a positive impact on those within the medical field
+2. What can we do to ensure the safety of the patient using our tech
+3. Will our startup assist too make the tasks within the medical field significantly easier and efficient?
+4. What is deemed as a successful outcome from our startup?
 **C. Strategy with Ethical Impacts AND Ethical Safeguards:**
 
 C.1 : OKRs: 
@@ -61,9 +61,7 @@ C.3: Ethical Impact(s)/Issue(s):
 * The lack of understanding of regulations can lead to a set-back.
 
 C.4: Ethical Safeguards:
-     1. For technical difficulties, product can be tested multiple times across multiple different areas before releasing to customer
-     2. For early stages of building time can be prioritised on the importance of the task to the entire objective
-     3. Reaching out to companies/people already interested in our startup/startups in relation to us can vastly speed up the process of           
-        funding
-     4. Projects will be broken up into smaller projects which will be split between teams, these teams will meet once a week and then
-        all teams should meet together once a month discussing the current state of each team as well as future plans
+1. For technical difficulties, product can be tested multiple times across multiple different areas before releasing to customer
+2. For early stages of building time can be prioritised on the importance of the task to the entire objective
+3. Reaching out to companies/people already interested in our startup/startups in relation to us can vastly speed up the process of funding
+4. Projects will be broken up into smaller projects which will be split between teams, these teams will meet once a week and then all teams should meet together once a month discussing the current state of each team as well as future plans
