@@ -1,4 +1,4 @@
-**A. Company Name:**
+**A. Company Name: OverDoc**
 
 **B. Long-Term Vision Statement**
 
