@@ -18,28 +18,28 @@ C.1 : OKRs:
 
 * Objective: Build Prototype & Raise Funding
 * * Key Result: Create beta device for testing
-* *Key Result: Identify and troubleshoot device issues
-* *Key Result: Pitch to 10 investors
-* *Key Result: Secure $x amount of funding 
-Objective: Ensure Regulatory Compliance
-Key Result: Create framework that promotes transparency amd accountability
-Key Result: Strengthen data privacy 
-Key Result: Reduce health and safety incidents
-Key Result: Pass all compliance audits 
-Objective: Begin Marketing Campaign
-Key Result: Increase website traffic
-Key Result: Launch $X campaign on Instagram 
-Key Result: Sign up X amount of influences
-Key Result: Offer discount for first X users
-Objective: Launch Product
-Key Result: Create product documentation
-Key Result: Obtain product vendors
-Key Result: Create training videos
-Key Result: Fulfill device inventory requirements
-Objective: Expand Customer Base
-Key Result: Conduct customer surveys
-Key Result: Raise/ensure customer satisfaction above 9/10
-Key Result: Increase ad campaigns
+* * Key Result: Identify and troubleshoot device issues
+* * Key Result: Pitch to 10 investors
+* * Key Result: Secure $x amount of funding 
+* Objective: Ensure Regulatory Compliance
+* * Key Result: Create framework that promotes transparency amd accountability
+* * Key Result: Strengthen data privacy 
+* * Key Result: Reduce health and safety incidents
+* * Key Result: Pass all compliance audits 
+* Objective: Begin Marketing Campaign
+* * Key Result: Increase website traffic
+* * Key Result: Launch $X campaign on Instagram 
+* * Key Result: Sign up X amount of influences
+* * Key Result: Offer discount for first X users
+* Objective: Launch Product
+* * Key Result: Create product documentation
+* * Key Result: Obtain product vendors
+* * Key Result: Create training videos
+* * Key Result: Fulfill device inventory requirements
+* Objective: Expand Customer Base
+* * Key Result: Conduct customer surveys
+* * Key Result: Raise/ensure customer satisfaction above 9/10
+* * Key Result: Increase ad campaigns
 
 
 C.2: Metrics:
