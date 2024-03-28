@@ -23,6 +23,7 @@ C.1 : OKRs:
 
 
 C.2: Metrics:
+
 1. 
 * Key Result: Create beta device for testing
 * Key Result: Identify and troubleshoot device issues
