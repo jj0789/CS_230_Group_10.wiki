@@ -18,9 +18,9 @@ C.1 : OKRs:
 
 * Objective: Build Prototype & Raise Funding
 * * Key Result: Create beta device for testing
- * Key Result: Identify and troubleshoot device issues
- * Key Result: Pitch to 10 investors
- * Key Result: Secure $x amount of funding 
+* * Key Result: Identify and troubleshoot device issues
+* * Key Result: Pitch to 10 investors
+* * Key Result: Secure $x amount of funding 
 * Objective: Ensure Regulatory Compliance
 * * Key Result: Create framework that promotes transparency amd accountability
 * * Key Result: Strengthen data privacy 
