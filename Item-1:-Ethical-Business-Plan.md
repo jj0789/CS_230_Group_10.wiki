@@ -17,7 +17,7 @@ B.4. Key Questions:
 C.1 : OKRs: 
 
 * Objective: Build Prototype & Raise Funding
- * * Key Result: Create beta device for testing
+* * * Key Result: Create beta device for testing
  * Key Result: Identify and troubleshoot device issues
  * Key Result: Pitch to 10 investors
  * Key Result: Secure $x amount of funding 
