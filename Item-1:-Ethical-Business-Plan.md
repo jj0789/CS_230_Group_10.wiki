@@ -24,28 +24,28 @@ C.1 : OKRs:
 
 C.2: Metrics:
 1. 
-* * Key Result: Create beta device for testing
-* * Key Result: Identify and troubleshoot device issues
-* * Key Result: Pitch to 10 investors
-* * Key Result: Secure $500,000 amount of funding
+* Key Result: Create beta device for testing
+* Key Result: Identify and troubleshoot device issues
+* Key Result: Pitch to 10 investors
+* Key Result: Secure $500,000 amount of funding
 2.
-* * Key Result: Create framework that promotes transparency and accountability
-* * Key Result: Strengthen data privacy
-* * Key Result: Reduce health and safety incidents by 20%
-* * Key Result: Pass all compliance audits 
+* Key Result: Create framework that promotes transparency and accountability
+* Key Result: Strengthen data privacy
+* Key Result: Reduce health and safety incidents by 20%
+* Key Result: Pass all compliance audits 
 3. 
-* * Key Result: Increase website traffic by 30%
-* * Key Result: Launch partner campaign on Instagram 
-* * Key Result: Sign up 10 influences as reps
-* * Key Result: Offer discount for first 100 users
-* * Key Result: Conduct customer surveys
-* * Key Result: Raise/ensure customer satisfaction above 9/10
-* * Key Result: Increase ad campaigns by 15%
+* Key Result: Increase website traffic by 30%
+* Key Result: Launch partner campaign on Instagram 
+* Key Result: Sign up 10 influences as reps
+* Key Result: Offer discount for first 100 users
+* Key Result: Conduct customer surveys
+* Key Result: Raise/ensure customer satisfaction above 9/10
+* Key Result: Increase ad campaigns by 15%
 4.
-* * Key Result: Create product documentation
-* * Key Result: Obtain 5 product vendors
-* * Key Result: Create training videos
-* * Key Result: Fulfill device inventory requirements of at least 500 units
+* Key Result: Create product documentation
+* Key Result: Obtain 5 product vendors
+* Key Result: Create training videos
+* Key Result: Fulfill device inventory requirements of at least 500 units
 
 C.3: Ethical Impact(s)/Issue(s):
 
