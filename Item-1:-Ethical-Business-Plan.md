@@ -52,13 +52,7 @@ C.2: Metrics:
 * Key Result: Fulfill device inventory requirements of at least 500 units
 
 C.3: Ethical Impact(s)/Issue(s):
-1. Build Prototype & Raise Funding:
-* Technical difficulties can occur and the lack of access of specific materials. 
-* Timelines and how time dependent we want to be for the early stages of building.
-* Funding availability depends on timing and how people are willing to donate to us if it does become a success or a failure.
-* Team chemistry which can slow down the project if not all teammates communicate well.
-2. Ensure Regulatory Compliance:
-* The lack of understanding of regulations can lead to a set-back.
+Technical difficulties, material constraints, and meeting deadlines are all part of building the prototype and obtaining finance. Furthermore, it is imperative to ensure regulatory compliance because ignorance might result in serious consequences. Project success depends on efficient team communication and a clear grasp of the rules.
 
 C.4: Ethical Safeguards:
 1. For technical difficulties, product can be tested multiple times across multiple different areas before releasing to customer
