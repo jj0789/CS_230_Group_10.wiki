@@ -1,7 +1,11 @@
 Core Items:
+
 Adequacy and effectiveness of current regulatory frameworks
+
 Consent and legitimate use of collected data
+
 Enhance employee working life and contribute to professional development 
+
 Ensure Employees Embrace Ethical Values
 
 Leaders:
