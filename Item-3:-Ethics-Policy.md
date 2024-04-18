@@ -5,7 +5,11 @@ Enhance employee working life and contribute to professional development
 Ensure Employees Embrace Ethical Values
 
 Leaders:
+
 Fei-Fei Li - Computer Scientist in AI - Innovating Medicine
+
 Drew Houston - DropBox CEO - Work Culture
+
 Dean Kamen - Inventor
+
 James Park - Fitbit CEO
