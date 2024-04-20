@@ -8,7 +8,7 @@ Fairness & Employee Value & Recognition
 
 Motivation:
 
-We love and our driven by a passion for enhancing patient care through innovative. Our team is dedicated to creating solutions that empower healthcare providers with accurate and real-time patient data, ultimately improving medical outcomes and quality of life. We fear stagnation and complacency, as well as failing to meet our core values. We're committed to staying ahead of the curve in technology and regulatory developments, ensuring our products remain at the forefronts. 
+We love and our driven by a passion for enhancing patient care through innovation. Our team is dedicated to creating solutions that empower healthcare providers with accurate and real-time patient data, ultimately improving medical outcomes and quality of life. We fear stagnation and complacency, as well as failing to meet our core values. We're committed to staying ahead of the curve in technology and regulatory developments, ensuring our products remain at the forefronts. 
 
 Summary:
 1. Informative
