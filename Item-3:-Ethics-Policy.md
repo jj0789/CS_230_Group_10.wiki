@@ -17,3 +17,6 @@ Drew Houston - DropBox CEO - Work Culture
 Dean Kamen - Inventor
 
 James Park - Fitbit CEO
+
+3B. Why we chose Fei-Fei Li to be on the board?
+
