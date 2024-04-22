@@ -8,7 +8,7 @@ Enhance employee working life and contribute to professional development
 
 Ensure Employees Embrace Ethical Values
 
-**Board Members:**
+**B. Board Members:**
 
 * Fei-Fei Li - Computer Scientist in AI - Innovating Medicine
 
