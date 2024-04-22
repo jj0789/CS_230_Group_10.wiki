@@ -1,4 +1,4 @@
-Core Items:
+**A. Core Items:**
 
 Adequacy and effectiveness of current regulatory frameworks
 
