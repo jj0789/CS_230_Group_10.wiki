@@ -8,15 +8,17 @@ Enhance employee working life and contribute to professional development
 
 Ensure Employees Embrace Ethical Values
 
-Leaders:
+**Board Members:**
 
-Fei-Fei Li - Computer Scientist in AI - Innovating Medicine
+* Fei-Fei Li - Computer Scientist in AI - Innovating Medicine
 
-Drew Houston - DropBox CEO - Work Culture
 
-Dean Kamen - Inventor
 
-James Park - Fitbit CEO
+* Drew Houston - DropBox CEO - Work Culture
+
+* Dean Kamen - Inventor
+
+* James Park - Fitbit CEO
 
 3B. Why we chose Fei-Fei Li to be on the board?
 
