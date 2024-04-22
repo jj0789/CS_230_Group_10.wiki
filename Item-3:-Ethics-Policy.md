@@ -16,9 +16,11 @@ Fei-Fei Li is a China born American, who graduated from Princeton University wit
 
 Fei-Fei Li has extensive work in artificial intelligence, computer science and engineering make her an excellent choice as a board member. Li's diversification into AI within health care is instrumental in improving the technology of our company and fostering innovation.
 
-* Drew Houston - DropBox CEO
+* Drew Houston - Entrepreneur
 
+Drew Houston is the founder and current CEO of Dropbox, a file storage and sharing service. Drew graduated from the Massachusetts Institute of Technology with a degree in computer science. Drew is a current member of the board of directors for Meta.
 
+With a current net worth of $1.8 billion, Drew Houston has shown shrewdness as a businessmen. Drew bring more than just a business acumen to the table. With an approval rating of 86% by his employees, Drew has the capabilities to establish a great work culture within this company. Providing an exceptional employee experience is at the forefront of our company, which makes Drew Houston an important board member. 
 
 * Dean Kamen - Inventor
 
