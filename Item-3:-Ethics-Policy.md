@@ -10,13 +10,13 @@ Ensure Employees Embrace Ethical Values
 
 **B. Board Members:**
 
-* Fei-Fei Li - Computer Scientist in AI - Innovating Medicine
+* Fei-Fei Li - Computer Scientist in Artificial Intelligence
 
 Fei-Fei Li is a China born American, who graduated from Princeton University with a major in physics. Li also received certificates in computer science and engineering. Li is well known for her work on ImageNet, an image database used by image recognition software. Additionally, Li is also well known for her work in creating programs to teach future generations about AI technology. Li is currently a professor at Stanford University. 
 
 Fei-Fei Li has extensive work in artificial intelligence, computer science and engineering make her an excellent choice as a board member. Li's diversification into AI within health care is instrumental in improving the technology of our company and fostering innovation.
 
-* Drew Houston - DropBox CEO - Work Culture
+* Drew Houston - DropBox CEO
 
 
 
