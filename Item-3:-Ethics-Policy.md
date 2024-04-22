@@ -20,11 +20,13 @@ Fei-Fei Li has extensive work in artificial intelligence, computer science and e
 
 Drew Houston is the founder and current CEO of Dropbox, a file storage and sharing service. Drew graduated from the Massachusetts Institute of Technology with a degree in computer science. Drew is a current member of the board of directors for Meta.
 
-With a current net worth of $1.8 billion, Drew Houston has shown shrewdness as a businessmen. Drew bring more than just a business acumen to the table. With an approval rating of 86% by his employees, Drew has the capabilities to establish a great work culture within this company. Providing an exceptional employee experience is at the forefront of our company, which makes Drew Houston an important board member. 
+With a current net worth of $1.8 billion, Drew Houston has shown shrewdness as a businessmen. Houston bring more than just a business acumen to the table. With an approval rating of 86% by his employees, Houston has the capabilities to establish a great work culture within this company. Providing an exceptional employee experience is at the forefront of our company, which makes Drew Houston an important board member. 
 
 * Dean Kamen - Inventor
 
-* James Park - Fitbit CEO
+* James Park - Entrepreneur
 
-3B. Why we chose Fei-Fei Li to be on the board?
+James Park is a Co-Founder and current CEO of Fitbit, a technology company that provides a line of wearable technology products. Park attended Harvard College as a computer science major, though he did not complete his degree in order to start his own company. Park, along with Eric Friedman, created a Fitbit in March 2007 and become one of the largest producers of wearable technology.
+
+As one of the pioneers in wearable technology, James Park is an excellent choice for a member of our board. Fitbit has evolved into one of the leaders of wearable tech, Parks knowledge base would be invaluable to our board as we seek to advance this technology. 
 
