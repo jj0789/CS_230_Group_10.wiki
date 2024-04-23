@@ -22,8 +22,6 @@ Drew Houston is the founder and current CEO of Dropbox, a file storage and shari
 
 With a current net worth of $1.8 billion, Drew Houston has shown shrewdness as a businessmen. Houston bring more than just a business acumen to the table. With an approval rating of 86% by his employees, Houston has the capabilities to establish a great work culture within this company. Providing an exceptional employee experience is at the forefront of our company, which makes Drew Houston an important board member. 
 
-* Dean Kamen - Inventor
-
 * James Park - Entrepreneur
 
 James Park is a Co-Founder and current CEO of Fitbit, a technology company that provides a line of wearable technology products. Park attended Harvard College as a computer science major, though he did not complete his degree in order to start his own company. Park, along with Eric Friedman, created a Fitbit in March 2007 and become one of the largest producers of wearable technology.
