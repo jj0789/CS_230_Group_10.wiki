@@ -8,9 +8,9 @@ Data sharing is at the very center of our business. The utmost concern should be
 
 The professional responsibility of ensuring our system has adequate protection relies solely on us. Privacy is not only a legal right but a human right as well. The human right to privacy will only be violated if there is a lack of security within our system. As such, it is our responsibility to take every measure to ensure no such violation takes place. If an individual beliefs such a violation is possible, it is the responsibility of this individual to report and act. An effective security framework will only be achieved by maintaining professional competence.
 
-3. Enhance employee working life and contribute to professional development 
+3. Appropriate use and application of AI technologies
 
-
+AI has the capabilities of being both beneficial and harmful. We will ensure no inaccuracies or misuse of AI technologies by developing assigning only appropriate tasks to the AI system. Furthermore, auditing systems will be implemented to all AI systems to validate its proper use.   
 
 4. Ensure Employees Embrace Ethical Values
 
