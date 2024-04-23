@@ -1,12 +1,14 @@
 **A. Core Items:**
 
-Adequacy and effectiveness of current regulatory frameworks
+1. Consent and legitimate use of collected data
 
-Consent and legitimate use of collected data
+2. Adequacy and effectiveness of current regulatory frameworks
 
-Enhance employee working life and contribute to professional development 
+3. Enhance employee working life and contribute to professional development 
 
-Ensure Employees Embrace Ethical Values
+4. Ensure Employees Embrace Ethical Values
+
+In order for this business to enrich those who we serve, all employees must believe and practice our core beliefs. This must be true for all employees from top to bottom. It is our goal to create a partnership with the individuals who use our products, individuals who choose to trust us with their private information. We must maintain that trust, by following our core principals and weeding out those who do not, we will ensure we maintain that partnership allow us and our employees to continue to grow and flourish. 
 
 **B. Board Members:**
 
