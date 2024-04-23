@@ -29,7 +29,7 @@ Compliance for product regulations will be researched and enacted. Create a tech
 
 3.  Objective: Begin Marketing Campaign & Expand Customer Base
 
-
+Marketing campaigns will begin in order to expand market presence. Ad campaigns will be created to increase product website traffic. Product representatives will be hired to include social media presence. Practical discount offers for initial customers will be created to ensure product usage and increase customer base. 
 
 4.  Objective: Launch Product
 
