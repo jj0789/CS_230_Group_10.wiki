@@ -28,28 +28,40 @@ C.1 : OKRs:
 C.2: Metrics:
 
 1. 
+* Key Result: Launch product website/campaign(indiegogo)
 * Key Result: Create beta device for testing
 * Key Result: Identify and troubleshoot device issues
 * Key Result: Pitch to 10 investors
 * Key Result: Secure $500,000 amount of funding
+
+To build interest and test the market for our product, we will launch a product webpage detailing our goals and the product's potential, as well as a campaign on the website indiegogo. We will set out to build a prototype for extensive user testing, allowing us to identify and troubleshoot device issues and concerns. Testing will include hardware, software, user experience, and daily usage. After gathering enough data to produce a pitch deck, we will pitch the product to at least 10 distinct investors for funding support. Once our goal of $500,000 is obtained, we will take our next steps into production.
+
 2.
 * Key Result: Create framework that promotes transparency and accountability
 * Key Result: Strengthen data privacy
-* Key Result: Reduce health and safety incidents by 20%
+* Key Result: Build data security protocol
 * Key Result: Pass all compliance audits 
+
+To ensure our product meets regulatory standards, we will create a framework that promotes transparency and accountability at every step, emphasizing data privacy and encryption. We will establish a multi-layer system of data security that ensures no one within the company can access an individual's personal health data without direct permission. We will ensure we have met all compliance metrics and pass our audit.
+
 3. 
 * Key Result: Increase website traffic by 30%
 * Key Result: Launch partner campaign on Instagram 
 * Key Result: Sign up 10 influences as reps
 * Key Result: Offer discount for first 100 users
-* Key Result: Conduct customer surveys
-* Key Result: Raise/ensure customer satisfaction above 9/10
+* Key Result: Conduct user surveys
+* Key Result: Raise/ensure user satisfaction above 9/10
 * Key Result: Increase ad campaigns by 15%
+
+To increase our total website traffic by 30%, we will build out support for an instagram partner campaign allowing 10 new representatives to make content using and promoting the product. To get more clickthrough, we will be offering a discount of 30% off to the first 100 users of the product. Once the product has been in the hands of the representatives for one business quarter, we will start collecting user surveys and requesting feedback. We will continue to tweak and improve the product until our overall user satisfaction is above 9/10. We will also increase the ad spending, and ad placements after the first business quarter in preparation for launch.
+
 4.
 * Key Result: Create product documentation
 * Key Result: Obtain 5 product vendors
 * Key Result: Create training videos
 * Key Result: Fulfill device inventory requirements of at least 500 units
+
+Once the final version of the product has been established, we will flesh out the website for the product and include the specific technical specifications as well as our data and security practices. We will obtain 5 vendors to sell our products through, and ensure that 500 units are distributed to each vendor. We will create appropriate training material on the usage of the product for both sales representatives and users at home. 
 
 C.3: Ethical Impact(s)/Issue(s):
 Technical difficulties, material constraints, and meeting deadlines are all part of building the prototype and obtaining finance. Furthermore, it is imperative to ensure regulatory compliance because ignorance might result in serious consequences. Project success depends on efficient team communication and a clear grasp of the rules.
