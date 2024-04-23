@@ -2,13 +2,15 @@
 
 1. Consent and legitimate use of collected data
 
-Data sharing is at the very center of our business. The utmost concern should be placed on achieving consent to utilize this data. Second, whoever uses this data must be well versed in the appropriate application of data collected.  
+Data sharing is at the very center of our business. The utmost concern should be placed on achieving consent from the customer and must be ascertained through an agreement. Our approach must be transparent, and must in no way assume consent is given. The customer must be explicitly told how and when data will be collected. Second, whomever has access to this data, must be well versed in the appropriate application of the data collected. Any misuse of customer information is unlawful and unethical. 
 
 2. Adequacy and effectiveness of current regulatory frameworks
 
 The professional responsibility of ensuring our system has adequate protection relies solely on us. Privacy is not only a legal right but a human right as well. The human right to privacy will only be violated if there is a lack of security within our system. As such, it is our responsibility to take every measure to ensure no such violation takes place. If an individual beliefs such a violation is possible, it is the responsibility of this individual to report and act. An effective security framework will only be achieved by maintaining professional competence.
 
 3. Enhance employee working life and contribute to professional development 
+
+
 
 4. Ensure Employees Embrace Ethical Values
 
