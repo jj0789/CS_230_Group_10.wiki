@@ -27,12 +27,13 @@ Generate an initial product design and prototype. This prototype will be sent ou
 
 Compliance for product regulations will be researched and enacted. Create a technology framework and ascertain any holes within security measures are resolved. Once complete, development  and implementation of AI technologies will be completed. Assessment of the system will continue until 100% compliance of audits is achieved. Regular test will be conducted to find and address and risks.
 
-3.  Objective: Begin Marketing Campaign & Expand Customer Base
+3.  Objective: Marketing Campaign
 
-Marketing campaigns will begin in order to expand market presence. Ad campaigns will be created to increase product website traffic. Product representatives will be hired to include social media presence. Practical discount offers for initial customers will be created to ensure product usage and increase customer base. 
+Marketing campaigns will begin in order to expand market presence. Ad campaigns will be created to increase product website traffic. Product representatives will be hired to build social media presence. Practical discount offers for initial customers will be created to ensure product usage and initial customer base. 
 
 4.  Objective: Launch Product
 
+To begin the process for product launch, agreements with product vendors will be completed. Training videos and products materials will be created. Fulfillment of all product orders will be completed prior to launch date.
 
 C.2: Metrics:
 
