@@ -20,6 +20,9 @@ B.4. Key Questions:
 C.1 : OKRs: 
 
 1.  Objective: Build Prototype & Raise Funding
+
+Generate an initial product design and prototype. This prototype will be sent out for testing and research by potential vendors and customers. Product feedback will be given to the design team for incorporation and updates. Testing and research will continue until final product design is achieved. Final product design will be pitched to multiple investors to secure funding. Investors will be chosen that suit the company needs and timetable. Once funding is secured, a business plan will be created with an acceptable burn rate. 
+
 2.  Objective: Ensure Regulatory Compliance
 3.  Objective: Begin Marketing Campaign & Expand Customer Base
 4.  Objective: Launch Product
