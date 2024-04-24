@@ -4,7 +4,7 @@ Transparency - We'll provide clear and comprehensive information about the devic
 
 Accountability - We will take full accountability for any malfunctions and non working products allowing the customer to receive either a full refund or replacement at no additional cost. Regular testing and calibration will be conducted to ensure reliability and prevent any in effective devices beforehand. One of our main focuses will be to accompany and tend to those that may happen to faces issues, we will provide extensive help troubleshooting and be sure to either solve the issue or be open to offering replacements depending on the circumstances.  
 
-Fairness & Employee Value & Recognition
+Fairness & Employee Value & Recognition - In order for a business to succeed, employees and management must work as a cohesive unit. Employees must feel valued within their organization. Employees must be engaged and listened to, feedback can be indicative of issues in the work place. As well as rewarding those individuals who performed beyond expectations. Additionally, a proper work life balance must be adhered to, overextended employees will only results in diminished results. 
 
 Motivation:
 
