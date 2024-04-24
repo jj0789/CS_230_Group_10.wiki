@@ -6,7 +6,7 @@ Data sharing is at the very center of our business. The utmost concern should be
 
 2. Adequacy and effectiveness of current regulatory frameworks
 
-The professional responsibility of ensuring our system has adequate protection relies solely on us. Privacy is not only a legal right but a human right as well. The human right to privacy will only be violated if there is a lack of security within our system. As such, it is our responsibility to take every measure to ensure no such violation takes place. If an individual beliefs such a violation is possible, it is the responsibility of this individual to report and act. An effective security framework will only be achieved by maintaining professional competence.
+The professional responsibility of ensuring our system has adequate protection relies solely on us. Privacy is not only a legal right but a human right as well. The human right to privacy will only be violated if there is a lack of security within our system. As such, it is our responsibility to take every measure to ensure no such violation takes place. If an employee believes such a violation is possible, it is the responsibility of this individual to report and act. An effective security framework will only be achieved by maintaining professional competence.
 
 3. Appropriate use and application of AI technologies
 
