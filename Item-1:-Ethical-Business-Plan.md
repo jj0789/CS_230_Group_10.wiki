@@ -15,6 +15,7 @@ B.4. Key Questions:
 2. What can we do to ensure the safety of the patient using our tech
 3. Will our startup assist too make the tasks within the medical field significantly easier and efficient?
 4. What is deemed as a successful outcome from our startup?
+
 **C. Strategy with Ethical Impacts AND Ethical Safeguards:**
 
 C.1 : OKRs: 
