@@ -75,7 +75,13 @@ To increase our total website traffic by 30%, we will build out support for an i
 Once the final version of the product has been established, we will flesh out the website for the product and include the specific technical specifications as well as our data and security practices. We will obtain 5 vendors to sell our products through, and ensure that 500 units are distributed to each vendor. We will create appropriate training material on the usage of the product for both sales representatives and users at home. 
 
 C.3: Ethical Impact(s)/Issue(s):
-Technical difficulties, material constraints, and meeting deadlines are all part of building the prototype and obtaining finance. Furthermore, it is imperative to ensure regulatory compliance because ignorance might result in serious consequences. Project success depends on efficient team communication and a clear grasp of the rules.
+1. Securing sufficient financing 
+
+2. Technical issues, loss or sharing of private data
+
+3. Misinformation about product related to data sharing
+
+4. Misuse of product leading to problems with data analytics.
 
 C.4: Ethical Safeguards:
 1. Reaching out to companies/people already interested in our startup/startups in relation to us can vastly speed up the process of funding
