@@ -90,4 +90,4 @@ C.4: Ethical Safeguards:
 
 3. Projects will be broken up into smaller projects which will be split between teams, these teams will meet once a week and then all teams should meet together once a month discussing the current state of each team as well as future plans
 
-4.. For early stages of building time can be prioritised on the importance of the task to the entire objective
+4. For early stages of building time can be prioritised on the importance of the task to the entire objective
